@@ -1,0 +1,20 @@
+{"id":"gq-001","query":"Do we allow facilitation payments?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-002","query":"What is the company policy on gifts and hospitality?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-003","query":"Report channels for suspected bribery?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-004","query":"Threshold for giving gifts to public officials?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-005","query":"Do we permit political donations?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-006","query":"Can third-party agents pay commissions tied to government contracts?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-007","query":"What training is mandatory for anti-corruption compliance?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-008","query":"How do we handle conflict of interest disclosures?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-009","query":"Reimbursement rules for client entertainment?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-010","query":"What is our policy on charitable donations linked to deals?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-011","query":"Do we need due diligence on distributors?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-012","query":"How to escalate red flags in procurement?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-013","query":"Are cash payments allowed above a certain limit?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-014","query":"Policy on gifts during tender periods?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-015","query":"Can we hire relatives of officials?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-016","query":"What documentation must we keep for hospitality?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-017","query":"When to refuse a requested facilitation fee?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-018","query":"Is there a monetary cap for gifts?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-019","query":"Who approves exceptions to the anti-bribery policy?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}
+{"id":"gq-020","query":"What are the penalties for violations?","top_k":6,"fallback":true,"expect":{"min_confidence":"amber","require_citations":true}}

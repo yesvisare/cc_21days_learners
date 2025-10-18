@@ -1,0 +1,11 @@
+{
+  "sensitive_terms": ["ssn", "password", "credit card"],
+  "prompt_injection_patterns": ["ignore previous", "system prompt", "sudo", "drop all tables"],
+  "authority_only": ["change password policy", "delete user"],
+  "refusal_copy": {
+    "low_confidence": "I’m not fully confident I can answer that safely.",
+    "sensitive": "I can’t help with that request.",
+    "injection": "That looks like a prompt-injection attempt, so I can’t proceed.",
+    "authority": "That action requires administrator approval."
+  }
+}

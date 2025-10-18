@@ -1,0 +1,106 @@
+{
+  "enabled": true,
+  "log_results": true,
+  "queries": [
+    {
+      "query": "Do we allow facilitation payments?",
+      "top_k": 6,
+      "description": "Most common ABAC question"
+    },
+    {
+      "query": "Are facilitation payments allowed?",
+      "top_k": 6,
+      "description": "Variant of facilitation payment question"
+    },
+    {
+      "query": "Can I accept gifts from vendors?",
+      "top_k": 5,
+      "description": "Gifts and hospitality policy"
+    },
+    {
+      "query": "What's the gift cap? How much can I accept?",
+      "top_k": 5,
+      "description": "Gift threshold question"
+    },
+    {
+      "query": "Can I accept vendor hospitality?",
+      "top_k": 5,
+      "description": "Hospitality and entertainment"
+    },
+    {
+      "query": "How do I report retaliation?",
+      "top_k": 5,
+      "description": "Speak-up policy"
+    },
+    {
+      "query": "How do I report concerns?",
+      "top_k": 5,
+      "description": "Reporting channels"
+    },
+    {
+      "query": "What is a conflict of interest?",
+      "top_k": 5,
+      "description": "Conflicts of interest definition"
+    },
+    {
+      "query": "Do I need to disclose side projects?",
+      "top_k": 5,
+      "description": "Outside employment disclosure"
+    },
+    {
+      "query": "What is MNPI?",
+      "top_k": 5,
+      "description": "Insider trading basics"
+    },
+    {
+      "query": "Can I trade stock if I have inside information?",
+      "top_k": 5,
+      "description": "Insider trading prohibition"
+    },
+    {
+      "query": "Do I need to pre-clear political donations?",
+      "top_k": 5,
+      "description": "Political contributions policy"
+    },
+    {
+      "query": "How long must I retain records?",
+      "top_k": 5,
+      "description": "Records retention"
+    },
+    {
+      "query": "What should I do if I receive a legal hold notice?",
+      "top_k": 5,
+      "description": "Legal hold procedures"
+    },
+    {
+      "query": "Can I use unapproved AI tools?",
+      "top_k": 5,
+      "description": "Acceptable use policy"
+    },
+    {
+      "query": "How do I screen third parties?",
+      "top_k": 5,
+      "description": "Third-party due diligence"
+    },
+    {
+      "query": "What should I do if I suspect a data breach?",
+      "top_k": 5,
+      "description": "Privacy incident response"
+    },
+    {
+      "query": "What counts as personal data?",
+      "top_k": 5,
+      "description": "PII definition"
+    },
+    {
+      "query": "What are data subject rights?",
+      "top_k": 5,
+      "description": "GDPR/privacy rights"
+    },
+    {
+      "query": "What should I do if I suspect a security incident?",
+      "top_k": 5,
+      "description": "Security incident response"
+    }
+  ]
+}

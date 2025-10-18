@@ -1,0 +1,14 @@
+Pinecone is a vector database designed for machine learning applications.
+It provides fast and scalable similarity search for high-dimensional vectors.
+Pinecone supports metadata filtering, allowing you to combine vector search with traditional filtering.
+The free tier includes 1 index with up to 100,000 vectors and 5GB of storage.
+
+OpenAI provides embedding models that convert text into numerical vectors.
+The text-embedding-3-small model generates 1536-dimensional vectors.
+These embeddings capture semantic meaning, allowing similar texts to have similar vector representations.
+OpenAI also provides powerful language models like GPT-4 for text generation.
+
+RAG combines retrieval systems with language models.
+First, relevant documents are retrieved from a knowledge base.
+Then, these documents are provided as context to the language model.
+This allows the model to answer questions based on specific, up-to-date information.

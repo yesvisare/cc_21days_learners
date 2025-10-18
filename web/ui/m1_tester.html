@@ -1,0 +1,62 @@
+<!doctype html>
+</style>
+</head>
+<body>
+<h1>rag21d · M1 Tester</h1>
+<div class="row">
+<input id="q" class="input" placeholder="Ask a question (e.g., Do we allow facilitation payments?)" />
+<button id="go">Ask</button>
+</div>
+<div class="small">Endpoint: <code>/api/query</code> (same host). Top‑k=6, fallback=true.</div>
+<div id="out"></div>
+
+
+<script>
+const banner = (conf) => {
+if(!conf) return '';
+const lvl = (conf.level||'').toLowerCase();
+const score = conf.score != null ? ` · score: ${conf.score}` : '';
+const cls = lvl==='green'?'green':(lvl==='amber'?'amber':'red');
+return `<span class="banner ${cls}">Confidence: ${lvl||'n/a'}${score}</span>`;
+};
+
+
+const citeList = (cites=[]) => {
+if(!cites.length) return '<div class="small">No citations.</div>';
+const items = cites.map((c,i)=>{
+const label = c.title ? `${c.title}` : (c.url || c.id || `source ${i+1}`);
+const href = c.url || '#';
+return `<li class="cite">[${i+1}] <a href="${href}" target="_blank" rel="noreferrer noopener">${label}</a></li>`
+}).join('');
+return `<ol>${items}</ol>`
+};
+
+
+async function ask(){
+const q = document.getElementById('q').value.trim();
+if(!q) return;
+const out = document.getElementById('out');
+out.innerHTML = '<div class="card">Running…</div>';
+try{
+const res = await fetch('/api/query',{
+method:'POST', headers:{'Content-Type':'application/json'},
+body: JSON.stringify({query:q, top_k:6, fallback:true})
+});
+const data = await res.json();
+out.innerHTML = `
+<div class="card">
+<div>${banner(data.confidence)}</div>
+<p>${(data.answer||'').replace(/\n/g,'<br/>')}</p>
+<div><strong>Citations</strong>${citeList(data.citations)}</div>
+</div>`;
+}catch(e){
+out.innerHTML = `<div class="card red">Error: ${e}</div>`
+}
+}
+
+
+document.getElementById('go').addEventListener('click', ask);
+document.getElementById('q').addEventListener('keydown', (e)=>{ if(e.key==='Enter') ask(); });
+</script>
+</body>
+</html>
